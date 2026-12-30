@@ -2,9 +2,9 @@
 
 # Hamayun Khan
 
-### App Developer, Flutter and Dart | Founder and CEO, The Valentum Digital Agency
+### App Developer, Flutter and Dart | Full-Stack Developer | Learning Agentic AI
 
-**Building intelligent applications, modern websites and eCommerce stores, and learning agentic AI.**
+**Building intelligent applications and modern software, and learning agentic AI by building it.**
 **Where Creativity Meets Strategy.**
 
 [![Website](https://img.shields.io/badge/Website-thevalentum.com-0B1530?style=for-the-badge&logo=googlechrome&logoColor=D4A843)](https://thevalentum.com)
@@ -17,7 +17,7 @@
 
 ## About Me
 
-I am Hamayun Khan, Founder and CEO of **The Valentum Digital Agency** in Peshawar, Pakistan, since March 2026. I build WordPress and WooCommerce websites, Shopify stores and eCommerce experiences for Pakistani and international clients, with a focus on clean design, speed and conversion.
+I am Hamayun Khan, an app developer from Peshawar, Pakistan. I build cross platform applications with Flutter and Dart, full stack web software, and I am learning agentic AI by building real agent systems. I am also the founder of [The Valentum](https://github.com/thevalentum), my digital agency, which has its own GitHub organisation.
 
 Alongside client work I develop applications, build browser games in JavaScript, and I am currently learning agentic AI by building it: my Vecto Merchant Agent plans campaigns, reads live store data, adapts mid run and waits for human approval before acting.
 
@@ -28,10 +28,6 @@ Alongside client work I develop applications, build browser games in JavaScript,
 
 ## What I Do
 
-- **WordPress Development:** custom websites, redesigns, WooCommerce stores, performance optimisation
-- **Shopify Development:** store design and customisation, eCommerce setup
-- **UI/UX and Conversion:** interfaces designed to guide visitors to enquire and buy
-- **SEO and Digital Marketing:** search visibility and growth for local and online businesses
 - **App Development:** cross platform mobile applications with Flutter and Dart, responsive interfaces and API connected features
 - **Browser Games:** original JavaScript games, including a 3D cricket game and a football game in portal review
 - **Agentic AI (learning):** studying agent workflows, tool calling and AI automation, building toward practical agent systems
